@@ -1,0 +1,8 @@
+image:
+  repository: northamerica-northeast2-docker.pkg.dev/cannoli-461415/sample-repo/sample-app
+  tag: "dev"
+replicaCount: 1
+service:
+  type: LoadBalancer
+  port: 80
+containerPort: 8080
